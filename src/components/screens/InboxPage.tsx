@@ -26,8 +26,8 @@ const InboxPage: React.FC = () => {
               placeholder="Search messages"
               className={`w-64 ${theme === "light" ? "bg-gray-100" : "bg-[#2e2e30]"}`}
             />
-          </div>
-        </div>
+          /* </div> */
+        /* </div> */
 
         <div
           className={`flex items-center justify-between ${theme === "light" ? "bg-gray-100" : "bg-[#2e2e30]"} p-2 rounded-lg`}
@@ -41,13 +41,13 @@ const InboxPage: React.FC = () => {
               <Filter className="mr-2 h-4 w-4" />
               Filter
             </Button>
-          </div>
+          /* </div> */
           <span
             className={theme === "light" ? "text-gray-600" : "text-gray-400"}
           >
             0 messages
           </span>
-        </div>
+        /* </div> */
       </header>
 
       <div
@@ -66,11 +66,11 @@ const InboxPage: React.FC = () => {
           <RefreshCw className="mr-2 h-4 w-4" />
           Refresh
         </Button>
-      </div>
+      /* </div> */
 
       <div className="mt-8 flex justify-end">
         <Button variant="default">Check for New Messages</Button>
-      </div>
+      /* </div> */
     </div>
   );
 };

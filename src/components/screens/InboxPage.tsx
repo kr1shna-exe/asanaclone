@@ -25,6 +25,7 @@ const InboxPage: React.FC = () => {
               type="text"
               placeholder="Search messages"
               className={`w-64 ${theme === "light" ? "bg-gray-100" : "bg-[#2e2e30]"}`}
+              onChange={(e) => console.log(e.target.value)}
             />
           </div>
         </div>
